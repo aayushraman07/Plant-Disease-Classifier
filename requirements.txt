@@ -1,7 +1,8 @@
 tensorflow==2.15.0
-tensorflow-cpu==2.15.0    
 numpy
+pandas
 matplotlib
 Pillow
+kagglehub
 jupyter
 ipykernel
